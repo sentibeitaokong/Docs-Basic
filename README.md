@@ -153,14 +153,6 @@ node .claude/skills/docs-check/scripts/check.mjs --all        # 全仓库
 
 克隆到新仓库后，记得同步修改 `config.mts` 中的 `base` 与 `repoUrl`。
 
-## 常见问题
-
-- **新页面不出现在侧边栏**：侧边栏不会自动生成，需要在 `sidebar` 中登记。
-- **图片 404**：确认文件在 `apps/docs/public/img/` 下，引用路径以 `/img/` 开头；构建时会自动加上 `base` 前缀。
-- **提交被拦截**：先看 commitlint 的提交类型是否合法，再看 `docs-check` 输出的 error；`[width(...)]` 相关问题可手动跑 `table-width` 重新计算。
-- **表格宽度没有自动更新**：`table-width` 需要浏览器环境，失败时只告警不会拦提交，可在本地手动运行。
-- **GitHub Pages 白屏或样式丢失**：通常是 `base` 与仓库名不一致，或 Pages Source 没有选择 **GitHub Actions**。
-
 ## 版权与致谢
 
-首页功能区图标来自 [Twemoji](https://github.com/jdecked/twemoji)（Copyright 2020 Twitter, Inc and other contributors，[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)），经 SVGO 压缩后使用。
+首页功能区图标来自 [Twemoji](https://github.com/jdecked/twemoji)(Copyright 2020 Twitter, Inc and other contributors,[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/))，经 SVGO 压缩后使用。
